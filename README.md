@@ -11,11 +11,27 @@ Anyone can write a perfect trading history after the fact. This repository makes
 | 1 | CLASSIFIED | 6.3 | 90 | running |
 | 2 | CLASSIFIED | 5.9 | 277 | running |
 | 3 | CLASSIFIED | 7.6 | 73 | running |
-| 4 | CLASSIFIED | 6.8 | 200 | running |
+| 4 | CLASSIFIED | 6.8 | 294 | running |
+| 5 | CLASSIFIED | 6.9 | 6,746 | not started |
+| 6 | CLASSIFIED | 5.3 | 2,297 | not started |
+| 7 | CLASSIFIED | 3.0 | 667 | not started |
+| 8 | CLASSIFIED | 4.8 | 316 | not started |
+| 9 | CLASSIFIED | 3.4 | 534 | not started |
+| 10 | CLASSIFIED | 5.3 | 514 | not started |
+| 11 | CLASSIFIED | 12.9 * | ~1,040 | not started |
+| 12 | CLASSIFIED | 10.7 * | ~290 | not started |
+| 13 | CLASSIFIED | 6.0 * | ~860 | not started |
+| 14 | CLASSIFIED | 1.8 * | 428 | running, passed its first check at 20 trades |
+| 15 | CLASSIFIED | 1.3 * | 20 | running |
 
-**Read this before the numbers.** Sharpe and Trades come from a simulation on past data, after estimated costs, over a final test period that was opened once. They are not profits. High Sharpe ratios over a few months usually shrink in real trading. No real money has been traded.
+**Read this before the numbers.** They come from simulations on past data, after estimated costs. They are not profits, and no real money has been traded.
 
-The live test decides. Its rules and its pass or fail criteria were fixed before it started. Results appear here from the fortieth trade, whether they are good or bad.
+- Without a star: only the final test period, opened once, on data never looked at before.
+- With a star (*): the whole history, including data used to find the idea. Trust these less.
+- Several strategies would compete for the same money, so the rows cannot be added up.
+- High Sharpe ratios over a few months usually shrink in real trading. Some of these will probably die.
+
+The live test decides. Its rules and its pass or fail criteria are fixed before it starts. Results will appear here whether they are good or bad.
 
 ## How a seal works
 
