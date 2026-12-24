@@ -1,5 +1,7 @@
 # sealed-ledger
 
+[![tests](https://github.com/onbyledger/sealed-ledger/actions/workflows/tests.yml/badge.svg)](https://github.com/onbyledger/sealed-ledger/actions/workflows/tests.yml)
+
 A track record you can check later, without the strategies.
 
 Anyone can write a perfect trading history after the fact. This repository makes that impossible for ours: every day the private records are sealed and the date of the seal is anchored to Bitcoin. The seals are published here.
@@ -23,6 +25,8 @@ Anyone can write a perfect trading history after the fact. This repository makes
 | 13 | CLASSIFIED | 6.0 * | ~860 | not started |
 | 14 | CLASSIFIED | 1.8 * | 428 | running, passed its first check at 20 trades |
 | 15 | CLASSIFIED | 1.3 * | 20 | running |
+| 16 | CLASSIFIED | 10.3 | ~1,280 | running, first counted day December 28 |
+| 17 | CLASSIFIED | 6.8 | ~870 | running, first counted day December 28 |
 
 **Read this before the numbers.** They come from simulations on past data, after estimated costs. They are not profits, and no real money has been traded.
 
@@ -55,3 +59,5 @@ python seal.py reveal ...             the records match the seal (needs the priv
 - That the strategies will keep working.
 
 Not investment advice.
+
+*Related: [backtest-lie-detector](https://github.com/onbyledger/backtest-lie-detector) · [Why most edges die](https://github.com/onbyledger/why-most-edges-die) · [tiny-server-kit](https://github.com/onbyledger/tiny-server-kit)*
