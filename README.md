@@ -27,6 +27,7 @@ Anyone can write a perfect trading history after the fact. This repository makes
 | 15 | CLASSIFIED | 1.3 * | 20 | running |
 | 16 | CLASSIFIED | 10.3 | ~1,280 | running, first counted day December 28 |
 | 17 | CLASSIFIED | 6.8 | ~870 | running, first counted day December 28 |
+| 18 | CLASSIFIED | 2.1 * | 2,574 | running, first counted day December 29 |
 
 **Read this before the numbers.** They come from simulations on past data, after estimated costs. They are not profits, and no real money has been traded.
 
