@@ -38,6 +38,18 @@ Anyone can write a perfect trading history after the fact. This repository makes
 
 The live test decides. Its rules and its pass or fail criteria are fixed before it starts. Results will appear here whether they are good or bad.
 
+<!-- rejected:start -->
+## The ones that failed
+
+| Rejected ideas | Variants tested | Updated |
+|---|---|---|
+| **at least 139** | **at least 35,700** | December 31, 2026 |
+
+The table above shows only what survived. These are the ideas that did not, and the variants we tried to get here. The more you try, the more good-looking results come from luck alone, so read the Sharpe ratios with these numbers next to them.
+
+Updated every week. An idea counts once, however many ways it failed. It can fail on past data, on costs, or because it could not be traded. Early work and automatic scans are not in the variants, so the true number is higher.
+<!-- rejected:end -->
+
 ## How a seal works
 
 1. Every day a private manifest lists the size and SHA-256 of every live-test record, including the tests that are losing.
